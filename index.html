@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Areva Africa | Advanced Warehouse Management Solutions</title>
+    <meta name="title" content="Areva Africa | Advanced Warehouse Management Solutions">
+    <meta name="description" content="Areva Africa provides state-of-the-art warehouse management systems (WMS), logistics optimization, and supply chain solutions across Africa.">
+    <meta name="keywords" content="warehouse management, WMS, logistics, supply chain, inventory control, distribution, Areva Africa, storage solutions">
+    <meta name="author" content="Areva Africa">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.arevaafrica.com/">
+    <meta property="og:title" content="Areva Africa | Advanced Warehouse Management Solutions">
+    <meta property="og:description" content="Areva Africa provides state-of-the-art warehouse management systems (WMS), logistics optimization, and supply chain solutions across Africa.">
+    <meta property="og:image" content="https://www.arevaafrica.com/assets/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.arevaafrica.com/">
+    <meta property="twitter:title" content="Areva Africa | Advanced Warehouse Management Solutions">
+    <meta property="twitter:description" content="Areva Africa provides state-of-the-art warehouse management systems (WMS), logistics optimization, and supply chain solutions across Africa.">
+    <meta property="twitter:image" content="https://www.arevaafrica.com/assets/twitter-image.jpg">
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#86FE07">
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'areva-green': '#86FE07',
+                        'areva-dark': '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="bg-white py-4 px-6 md:px-12 shadow-sm">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+        
+        <div class="flex-shrink-0">
+        <img src="Assets/images/main_logo_transparent.png" alt="Areva Africa Logo" class="h-12 md:h-16 w-auto">
+        </div>
+
+        <div class="hidden md:flex items-center space-x-8 text-[15px] tracking-tight">
+        <a href="#" class="text-gray-900 font-bold hover:text-[#8CFF00] transition-colors">Home</a>
+        <a href="#" class="text-gray-900 font-bold hover:text-[#8CFF00] transition-colors">Our services</a>
+        <a href="#" class="text-gray-900 font-bold hover:text-[#8CFF00] transition-colors">About Us</a>
+        <a href="#" class="text-gray-900 font-bold hover:text-[#8CFF00] transition-colors">Contacts</a>
+        </div>
+
+        <div class="flex items-center space-x-4">
+        <div class="hidden md:block">
+            <a href="#" class="bg-[#8CFF00] text-black px-6 py-2.5 rounded-lg font-bold hover:brightness-110 transition-all text-sm">
+            Get Custom Quote
+            </a>
+        </div>
+
+        <button id="mobile-menu-button" class="md:hidden focus:outline-none flex items-center">
+            <img src="Assets/images/menu.svg" alt="Menu" class="h-10 w-auto opacity-80 hover:opacity-100 transition-opacity">
+        </button>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden mt-4 flex flex-col space-y-4 pb-6 border-t pt-4 px-2">
+        <a href="#" class="text-gray-900 font-bold text-lg">Home</a>
+        <a href="#" class="text-gray-900 font-bold text-lg">Our services</a>
+        <a href="#" class="text-gray-900 font-bold text-lg">About Us</a>
+        <a href="#" class="text-gray-900 font-bold text-lg">Contacts</a>
+        <a href="#" class="bg-[#8CFF00] text-black px-6 py-4 rounded-lg font-bold text-center text-lg">
+        Get Custom Quote
+        </a>
+    </div>
+    </nav>
+
+    <script>
+    const btn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+    });
+    </script>
+
+
+    <!-- Hero Section -->
+    <section id="hero-carousel" class="relative min-h-[700px] flex items-center justify-center text-center px-6 py-20 bg-cover bg-center transition-all duration-1000 ease-in-out" 
+            style="background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), #8CFF00CC), url('Assets/images/hero_bg.png');">
+    
+    <div id="hero-content" class="max-w-4xl mx-auto z-10 transition-opacity duration-500 opacity-100">
+        <div class="inline-block mb-6">
+        <h1 id="hero-title" class="text-4xl md:text-6xl font-black text-white uppercase tracking-wider">
+            Warehouse Management
+        </h1>
+        </div>
+
+        <p id="hero-message" class="text-white text-lg md:text-xl leading-relaxed mb-10 font-medium max-w-3xl mx-auto">
+        Our Integrated Warehouse, Distribution & CRM System is a comprehensive business management platform designed to help organizations manage inventory.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#" class="w-full sm:w-auto bg-white text-black px-10 py-4 rounded-md font-bold uppercase tracking-tight hover:bg-gray-100 transition-all">
+            Get Started Now!
+        </a>
+        <a href="#" class="w-full sm:w-auto bg-[#8CFF00] text-black px-10 py-4 rounded-md font-bold uppercase tracking-tight hover:bg-lime-400 transition-all">
+            Our Services
+        </a>
+        </div>
+
+        <div id="hero-indicators" class="flex justify-center space-x-2 mt-16">
+        </div>
+    </div>
+    </section>
+
+    <section class="relative min-h-[600px] flex items-center justify-center py-20 px-6 bg-cover bg-center bg-no-repeat" 
+            style="background-image: url('Assets/images/core_principles.png');">
+    
+
+    <div class="relative max-w-6xl mx-auto text-center z-10">
+        <h2 class="text-3xl md:text-5xl font-medium text-white mb-16">
+        Our <span class="text-[#8CFF00]">Core Principles</span> Guide us.
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+        
+        <div class="flex flex-col items-center">
+            <div class="mb-6 h-16 w-16 flex items-center justify-center">
+            <img src="Assets/images/excelence.svg" alt="Operational Excellence" class="h-full w-auto">
+            </div>
+            <h3 class="text-white text-xl md:text-2xl font-light tracking-wide leading-tight uppercase">
+            operational<br>excellence
+            </h3>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="mb-6 h-16 w-16 flex items-center justify-center">
+            <img src="Assets/images/centric.svg" alt="Client-centric approach" class="h-full w-auto">
+            </div>
+            <h3 class="text-white text-xl md:text-2xl font-light tracking-wide leading-tight uppercase">
+            Client-centric<br>approach
+            </h3>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="mb-6 h-16 w-16 flex items-center justify-center">
+            <img src="Assets/images/innovation.svg" alt="Innovation driven" class="h-full w-auto">
+            </div>
+            <h3 class="text-white text-xl md:text-2xl font-light tracking-wide leading-tight uppercase">
+            innovation<br>driven
+            </h3>
+        </div>
+
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#" class="w-full sm:w-auto bg-white text-black px-8 py-3.5 rounded-md font-bold uppercase text-sm tracking-tight hover:bg-gray-100 transition-all">
+            Learn More About Us
+        </a>
+        <a href="#" class="w-full sm:w-auto bg-[#8CFF00] text-black px-8 py-3.5 rounded-md font-bold uppercase text-sm tracking-tight hover:bg-lime-400 transition-all">
+            Our Services
+        </a>
+        </div>
+    </div>
+    </section>
+
+    <section class="py-20 px-6 bg-white">
+  <div class="max-w-7xl mx-auto">
+    
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900">
+        Our <span class="text-[#8CFF00]">Core services</span>
+      </h2>
+      <p class="mt-4 text-gray-700 font-semibold max-w-2xl mx-auto">
+        We integrate the following key business functions to help streamline your warehousing experience.
+      </p>
+    </div>
+
+    <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+      </div>
+  </div>
+</section>
+
+<script>
+  const servicesData = [
+    {
+      title: "Van Sales & Route Distribution",
+      image: "Assets/images/analytics_bg.png", // Replace with your image
+      features: [
+        "Digital stock issuing to sales staff",
+        "Mobile invoicing and receipts",
+        "Cash and mobile money capture",
+        "End-of-day reconciliation Returns and damages tracking"
+      ]
+    },
+    {
+      title: "Inventory & Warehouse Control",
+      image: "Assets/images/analytics_bg.png", 
+      features: [
+        "Real-time stock level monitoring",
+        "Automated reordering system",
+        "Batch and expiry date tracking",
+        "Multi-location warehouse management"
+      ]
+    },
+    {
+      title: "CRM & Field Team Management",
+      image: "Assets/images/analytics_bg.png",
+      features: [
+        "Customer visit scheduling",
+        "GPS tracking for field agents",
+        "Performance analytics dashboard",
+        "Direct customer feedback integration"
+      ]
+    },
+    {
+      title: "Automated Reporting & BI",
+      image: "Assets/images/analytics_bg.png",
+      features: [
+        "Custom financial reports",
+        "Sales forecasting models",
+        "Inventory turnover analysis",
+        "One-click data export (PDF/Excel)"
+      ]
+    }
+  ];
+
+  const grid = document.getElementById('services-grid');
+
+  servicesData.forEach(service => {
+    const card = `
+      <div class="border-2 border-lime-400 rounded-3xl overflow-hidden flex flex-col shadow-lg hover:shadow-xl transition-shadow">
+        <div class="relative h-64 overflow-hidden">
+          <img src="${service.image}" alt="${service.title}" class="w-full h-full object-cover">
+          <div class="absolute top-4 right-4 bg-[#8CFF00] p-3 rounded-full shadow-md">
+            <img src="Assets/images/innovation_black.png" class="w-8 h-8" alt="icon">
+          </div>
+        </div>
+
+        <div class="p-8 flex-grow bg-white">
+          <h3 class="text-2xl font-bold text-gray-900 mb-4">${service.title}</h3>
+          
+          <ul class="space-y-2 mb-8 text-sm text-gray-700 font-medium">
+            ${service.features.map(f => `<li>${f}</li>`).join('')}
+          </ul>
+
+          <div class="flex gap-4">
+            <button class="flex-1 bg-[#8CFF00] text-black font-bold py-3 px-4 rounded-xl uppercase text-xs tracking-tight hover:brightness-105 transition-all">
+              I Want This Service
+            </button>
+            <button class="flex-1 border-2 border-lime-400 text-lime-500 font-bold py-3 px-4 rounded-xl uppercase text-xs tracking-tight hover:bg-lime-50 transition-all">
+              More Info
+            </button>
+          </div>
+        </div>
+      </div>
+    `;
+    grid.innerHTML += card;
+  });
+</script>
+
+<!-- Footer -->
+<footer class="relative w-full overflow-hidden bg-white">
+  
+  <div class="relative z-10 h-24 md:h-32"></div>
+
+  <div class="relative w-full">
+    
+    <div class="absolute inset-0 z-0 bg-[#1A1A1A] overflow-hidden" 
+         style="clip-path: ellipse(150% 100% at 50% 100%);">
+      <img src="Assets/images/footer_bg.png" alt="Footer Background" 
+           class="absolute bottom-0 w-full h-[70%] object-cover opacity-20 z-0">
+    </div>
+
+    <div class="relative z-30 max-w-3xl mx-auto px-6 -translate-y-1/2">
+      <div class="bg-[#86FE07] rounded-2xl p-6 md:p-8 text-center shadow-xl">
+        <p class="text-black text-[11px] md:text-xs font-semibold mb-4 opacity-90 uppercase tracking-tight">
+          Get the latest news, articles, and resources, sent straight to your email every month.
+        </p>
+        
+        <form class="flex flex-col sm:flex-row items-center gap-3 max-w-xl mx-auto">
+          <input type="email" placeholder="Email Address" class="w-full bg-white border-none rounded-md px-4 py-3 text-sm text-gray-700 outline-none focus:ring-2 focus:ring-black" required>
+          <button type="submit" class="w-full sm:w-auto bg-black text-white px-8 py-3 rounded-md font-black uppercase text-[10px] tracking-widest hover:bg-gray-800 transition-all whitespace-nowrap">
+            Subscribe Now
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="relative z-20 w-full max-w-7xl mx-auto px-6 pb-12">
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start text-center mb-16">
+        
+          <div class="flex flex-col items-center">
+              <img src="Assets/images/main_logo_transparent.png" alt="Areva Africa" class="h-24 mb-6 object-contain">
+          </div>
+
+          <div class="flex flex-col items-center">
+              <h4 class="text-[#8CFF00] font-bold text-lg mb-6">Quick Links</h4>
+              <nav class="text-white">
+                <ul class="space-y-3 font-medium">
+                    <li><a href="index.html" class="hover:text-[#8CFF00] underline decoration-blue-500 underline-offset-4 transition-colors">Home</a></li>
+                    <li><a href="#" class="hover:text-[#8CFF00] underline decoration-blue-500 underline-offset-4 transition-colors">Our Products</a></li>
+                    <li><a href="#" class="hover:text-[#8CFF00] underline decoration-blue-500 underline-offset-4 transition-colors">Our story</a></li>
+                    <li><a href="#" class="hover:text-[#8CFF00] underline decoration-blue-500 underline-offset-4 transition-colors">Contacts</a></li>
+                </ul>
+              </nav>
+          </div>
+
+          <div class="flex flex-col items-center text-white">
+              <h4 class="text-[#8CFF00] font-bold text-lg mb-6">Other Links</h4>
+              <ul class="space-y-3 font-medium">
+                <li><a href="#" class="hover:text-[#8CFF00] transition-colors">Meet The Team</a></li>
+                <li><a href="privacy_policy.html" class="hover:text-[#8CFF00] transition-colors">Privacy Policy</a></li>
+                <li><a href="terms_conditons.html" class="hover:text-[#8CFF00] transition-colors">Term and Conditions</a></li>
+                <li><a href="#" class="hover:text-[#8CFF00] transition-colors">Give Us a feedback</a></li>
+              </ul>
+          </div>
+        </div>
+
+    <div class="flex flex-col items-center justify-center gap-8 border-t border-white/10 pt-12 text-center">
+    
+    <div class="flex flex-col md:flex-row items-center gap-4">
+        <div class="bg-[#8CFF00] p-3 rounded-lg shadow-inner">
+        <img src="Assets/images/phone.svg" alt="Phone" class="w-6 h-6">
+        </div>
+        <p class="text-white text-xl md:text-2xl font-bold tracking-wider">
+        +254 700 000 000 | +254 700 000 010
+        </p>
+    </div>
+
+    <div class="bg-[#8CFF00] px-8 py-3 rounded-xl flex items-center justify-center gap-6 shadow-lg">
+        <a href="#" class="hover:scale-110 transition-transform"><img src="Assets/images/facebook.svg" alt="Facebook" class="w-5 h-5"></a>
+        <a href="#" class="hover:scale-110 transition-transform"><img src="Assets/images/whatsapp.svg" alt="Whatsapp" class="w-5 h-5"></a>
+        <a href="#" class="hover:scale-110 transition-transform"><img src="Assets/images/instagram.svg" alt="Instagram" class="w-5 h-5"></a>
+        <a href="#" class="hover:scale-110 transition-transform"><img src="Assets/images/linkedin.svg" alt="Linkedin" class="w-5 h-5"></a>
+        <a href="#" class="hover:scale-110 transition-transform"><img src="Assets/images/tiktok.svg" alt="Tiktok" class="w-5 h-5"></a>
+    </div>
+    
+    </div>
+
+        <div class="mt-12 pt-8 text-center text-white/40 text-[10px] uppercase tracking-widest font-bold">
+          <p>© <span id="year"></span> AREVA AFRICA. Developed by <a href="https://quickofficepointe.co.ke" target="_blank" class="text-[#8CFF00] hover:underline">Quick Office Pointe</a></p>
+        </div>
+
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+
+
+    <script src="Assets/js/carousel.js"></script>
+
+</body>
+</html>
